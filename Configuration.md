@@ -3,7 +3,7 @@
 You can get a basic and complete User Secrets Json for Veni from the [Engineering Staff information forum](https://discord.com/channels/768923191073701909/1079181729337716808/1079181729337716808).
 When referring to configuration sections below, not that where ever `.` appears in a Setting Name it indicates a value within an object. For example, `Clu.RuntimeKey` would imply a `Clu` object (`{}`) with a `RuntimeKey` value within. Also, note that setting names are case-sensitive. A full example can be seen below. 
 
-### Example User Settings
+## Example User Settings
 ```json
 {
   "DiscordBotToken": <your-discord-token>,
@@ -74,19 +74,19 @@ When referring to configuration sections below, not that where ever `.` appears 
 }
 ```
 
-## Via Environment Variables
+# Via Environment Variables
 
 Environment variables must be prefixed with `FFXIV_VENUES_VENI_` to be recognised. 
 Where `.` appears in a Setting Name it indicates a value subsection and should be replaced with two underscores (`__`).
 For example, `Clu.RuntimeKey` would become `FFXIV_VENUES_VENI_Clu__RuntimeKey`. 
 
-## Root
+# Root
 
 | Setting Name | Description | Value Type |
 |--------------|-------------|------------|
 | DiscordBotToken  | This is the token used to authenticate Veni to the Discord API. Create your own bot at discord.com/developers, or ask Kana for a Developer token. |  String |
 
-## Clu
+# Clu
 
 This section configures Veni's Conversational Language Understanding for intent classification, if this is miss configured Veni will fail to understand intent from natural language and users will need to rely on commands only. 
 
@@ -97,7 +97,7 @@ This section configures Veni's Conversational Language Understanding for intent 
 | Clu.Project | This is the name of the project configured in the CLU hub. |  String |
 | Clu.Deployment | This is the name of the training deployment to use. |  String |
 
-## Logging
+# Logging
 
 This section configures the logging in Veni. Veni has the ability to log to a BetterStack feed. 
 
@@ -106,7 +106,7 @@ This section configures the logging in Veni. Veni has the ability to log to a Be
 | Logging.MinimumLevel | The verbosity of the logging Veni should output. |  Verbose, Debug, Information, Warning, Error, Fatal |
 | Logging.BetterStackToken | The source token from Better stack for logging. |  String |
 
-## Davinci3
+# Davinci3
 
 This section configures the Davinci3 API from OpenAI.
 
@@ -114,14 +114,14 @@ This section configures the Davinci3 API from OpenAI.
 |--------------|-------------|------------|
 | Davinci3.ApiKey | The API key for the OpenAI API. |  String |
 
-## Ui
+# Ui
 This section provides some basic information about the web UI available to users. 
 
 | Setting Name | Description | Value Type |
 |--------------|-------------|------------|
 | Ui.BaseUrl | The base URL of the user interface. |  String |
 
-## Api
+# Api
 This section configures the FFXIV Venues API that Veni will use to work with Venues. The key which Veni is given needs full scopes and permissions for Veni to operate at with full functionality.
 
 | Setting Name | Description | Value Type |
@@ -129,7 +129,7 @@ This section configures the FFXIV Venues API that Veni will use to work with Ven
 | Api.BaseUrl | The base URL of the FFXIV Venues API. |  String |
 | Api.AuthorizationKey | The authorization key for the FFXIV Venues API. |  String |
 
-## Persistence
+# Persistence
 This section configures the persistence.
 
 | Setting Name | Description | Value Type |
@@ -137,7 +137,7 @@ This section configures the persistence.
 | Persistence.Provider | The type of persistence provider. |  String |
 | Persistence.ConnectionString | The connection string to connect to the persistence provider. |  String |
 
-## Notifications
+# Notifications
 
 This section configures you will receive notifications for certain events in Venues. 
 
@@ -155,7 +155,7 @@ This section configures you will receive notifications for certain events in Ven
 | Notifications.MissingSplash.Japan | The list of discord user ids to receive notifications for any venue created in Japan data centers without a banner image. | Array\<ulong> |
 | Notifications.Help | The discord user id to notify when a user asks for help. | Array\<ulong> |
 
-## Authorization
+# Authorization
 
 This section configures the authorization of discord users. 
 
@@ -164,7 +164,7 @@ This section configures the authorization of discord users.
 | Authorization.Master.UserId | The discord user id which to grant all permissions. |  String |
 | Authorization.ManagerPermissions | The permissions granted to managers to their own venues. | Array<[Permission](#Permissions)> |
 
-## Authorization Permission Sets
+# Authorization Permission Sets
 
 Permissions Sets is an object array, wherein each object specifies a set of permissions and a set of discord user ids to which to grant those permissions.
 
@@ -174,7 +174,7 @@ Permissions Sets is an object array, wherein each object specifies a set of perm
 | Authorization.PermissionSets[0].Permissions | The array of permission to grant to the discord users in the Members array of this permission set. |  Array\<[Permission](#Permissions)> |
 | Authorization.PermissionSets[0].Members | The discord user id's to which to grant the permissions in the Permissions array of this permission set. |  Array\<ulong> |
 
-## Permissions
+# Permissions
 
 | Permission Name | Description |
 | -------------- | ----------- |
