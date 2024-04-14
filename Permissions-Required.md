@@ -1,11 +1,11 @@
-## Scopes
+# Scopes
 - bot
 - applications.commands
 
-## Bot permissions
+# Bot permissions
 - Send Messages
 - Send Messages in Threads
 
-## Permissions needed for optional features
+# Permissions needed for optional features
 - Manage Nicknames
 - Manage Roles
