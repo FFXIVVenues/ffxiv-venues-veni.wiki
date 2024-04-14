@@ -4,7 +4,7 @@
 - You have Git, Docker, and Docker Compose installed.
 - You know how to set user-secrets in your IDE of choice.
 
-# Setup Veni application with Discord
+# Setup Discord application
 
 1) Visit the [Discord Developers portal](https://discord.com/developers/applications) and create a new application
 2) In the Bot section, generate a new Token and take note of it
