@@ -15,7 +15,7 @@
 
 Veni requires a data store and the FFXIV Venues API to operate. 
 
-1) Follow the instructions to start an [FFXIV Venues Stack](https://github.com/FFXIVVenues/ffxivvenues-infrastructure/blob/master/FFXIV%20Venues/README.md)
+1) Follow the instructions to start an [FFXIV Venues Stack](https://github.com/FFXIVVenues/ffxiv-venues-infrastructure/blob/master/FFXIV%20Venues/README.md)
 2) Stop the Veni Docker container
 
 # Setup Veni
